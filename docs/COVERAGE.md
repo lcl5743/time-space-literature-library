@@ -1,10 +1,10 @@
 # Coverage and snapshot dates
 
-The sharing edition was prepared on 12 November 2026 from the October snapshot. The thematic collection was then updated on 13 November 2026 from 13 newly published source articles and on 14 November 2026 from a key-paper check and a screen of AISTATS, UAI and TMLR; the journal collection is limited to 25 October 2026.
+The sharing edition was prepared on 12 November 2026 from the October snapshot. The thematic collection was then updated on 13 and 14 November 2026 (new source articles, a key-paper check and a screen of AISTATS, UAI and TMLR) and on 9 December 2026 (newly published proceedings, six new source articles and a verification pass over all records); the journal collection is limited to 25 October 2026.
 
 ## Thematic collection
 
-9,030 candidate records; 8,323 abstracts; 4,843 OpenAlex citation matches. The 588 records added on 13 and 14 November 2026 have no citation count yet. The citation snapshot is dated 21 October 2026. Conference/year source coverage and discovery receipts are included in `data/library.json`. 161 extraction fragments are retained for reconciliation and hidden by default.
+9,235 candidate records; 8,489 abstracts; 4,843 OpenAlex citation matches. Records added since the citation snapshot of 21 October 2026 have no citation count yet. Conference/year source coverage and discovery receipts are included in `data/library.json`. 161 extraction fragments are retained for reconciliation and hidden by default.
 
 ### Update of 13 November 2026
 
@@ -63,6 +63,38 @@ The complete official paper list of every available year was screened with the t
 - Not screened: UAI 2010 and 2012, for which no official paper list is online. TMLR years before 2022 are marked as before the journal existed.
 
 The coverage table on the website now shows 18 rows: the original 15 conferences plus AISTATS, UAI and TMLR.
+
+### Update and verification of 9 December 2026
+
+**New papers.** 205 records were added.
+
+| Source | Papers checked | Added | Basis |
+| --- | ---: | ---: | --- |
+| CIKM 2026 proceedings (ACM, 1,081 papers) | 98 title matches | 98 | Complete Crossref listing of the proceedings, screened with the conference title pattern (`scripts/screen-crossref.py`) |
+| SDM 2026 proceedings (SIAM, 53 papers) | 8 title matches | 8 | Same |
+| TMLR official directory | papers accepted after the journal cutoff | 11 | The TMLR screen now reads the live directory as well as the journal collection |
+| ECCV 2026 volumes that DBLP indexed after October | 40 | 40 | DBLP title screen; each DOI checked in Crossref |
+| Six source articles of 15 November – 6 December 2026 | 75 | 48 | ICDM 2026 papers (41) matched to the official ICDM 2026 programme; CIKM 2026 papers (2) by DOI; world-model preprints (5) from arXiv. 27 listed papers were already present and gained the article as a source |
+
+CIKM 2026 and SDM 2026 had no records before because DBLP had not indexed their proceedings. Abstracts come from the publisher (Crossref or the Springer page), from an arXiv version with the same title, or from OpenAlex's copy of the publisher abstract; 39 new records have none (mostly ICDM 2026 papers without a public version). The ICDM 2026 papers are marked as listed in the official programme; their proceedings are not published yet. The source directory now holds 248 articles; the two LLM × graph articles and the Chronos-3 model announcement are indexed without paper records.
+
+**Verification.** `scripts/verify-records.py` compared every record that has a DOI or appears in an official proceedings listing with the source:
+
+| Result | Records |
+| --- | ---: |
+| Upgraded to “正式来源已核验 / 正式会议与年份已核验” from an official proceedings listing (NeurIPS, ICLR, ICML, CVPR, ICCV, ECCV) | 2,432 |
+| Upgraded from Crossref publisher metadata (title, venue and conference year agree) | 3,922 |
+| Already formally verified, confirmed again | 667 |
+| Conference year corrected (ECCV 2024 papers dated 2025 by DBLP's publication year) | 27 |
+| DOI added after an exact-title Crossref search | 146 |
+| Wrong DOI replaced (one pointed to another paper, one had a typing error) | 2 |
+| Venue corrected (WSDM 2026 papers listed as ICDE in a source article) | 3 |
+
+7,445 of 9,235 records now carry the formal status. Each correction keeps the old value in the record's `conflicts`. Left unchanged and listed for review: 1 record whose title differs from the publisher's (PVLDB, one word); 3 whose DOI points to a journal track (ECML PKDD) or a workshop (ACL 2026); 22 DOIs that do not resolve (15 WWW 2026 DOIs not registered yet, 6 IJCAI 2011 DOIs never registered, and a truncated duplicate of a KDD 2024 record, now marked as conflicting); 1 CVPR record already marked as conflicting whose year the CVF listing gives as 2026; and 187 records without a DOI for which no identical title was found, including the 41 ICDM 2026 papers whose proceedings are not out yet.
+
+Not checked against a listing: NeurIPS 2025 (the main-track proceedings are not online yet), ICLR before 2024 (no proceedings site), ECCV 2026 (not on ECVA yet) and venues without a DOI or official list. 537 records from source articles remain unverified because no official source confirms them; they keep the status “待核验 / 未核验”.
+
+The coverage table now marks ICCV in even years and ECCV in odd years as not held instead of as screened.
 
 ## Journal inventory
 

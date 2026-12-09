@@ -2,9 +2,9 @@
   "meta": {
     "source": "OpenAlex",
     "retrieved_at": "2026-10-21T13:05:01.038955+00:00",
-    "records": 9030,
+    "records": 9235,
     "matched": 4843,
-    "unknown": 4187,
+    "unknown": 4392,
     "requests": 556,
     "rate_limited_requests": 346,
     "failed_requests": 347,
@@ -161104,6 +161104,1236 @@
       "status": "unmatched",
       "source": "OpenAlex",
       "note": "Added 2026-11-14 after the citation snapshot; not queried yet"
+    },
+    "P-62E9C70D855F": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-61CE776230E4": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-A79C390DC7FB": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-4B7FCF667564": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-B3A1EE39AAAC": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-F55B9D8F8C8D": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-F652F4BBAE2B": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-D04BE7455ECF": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-E717E3E89CD4": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-1BE726AEDD85": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-0477FD4F2B93": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-EF9111130745": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-FE0E6B144796": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-EF26007A0448": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-A3A64D8D4D2F": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-DA881FDE976A": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-D28E1713EB3A": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-10FC6E48C137": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-2680BE7350BF": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-E626C46D14CC": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-97A963E29CEF": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-DAB2EEE74E16": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-D96B477E30C9": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-7747A2552487": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-D03A5949D746": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-E933EE1470AD": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-0F58C7578342": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-796E88CD5EE4": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-2E004C8C3F7D": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-F4A5B6CA4823": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-2E563C8604C3": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-2193E5120B3D": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-2A7730C91AFE": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-E323B47BDAB7": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-1E972754FDE6": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-E2ADE0DC0B7F": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-E3FF6B712764": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-8298C7E769A6": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-87778B6423BF": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-E6DC2C565DB7": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-0F05BA9E4716": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-CB0572E55131": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-AC22688B24C0": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-B132321A8A47": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-BEFFE3AC9B9E": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-4BA5A85B05A0": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-9430CBED2785": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-A6FE9392884F": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-4F9503591D0C": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-62947C742BFB": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-9F4CACD28F69": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-B1A59526D31C": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-E0EFB55050C6": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-670113D9FFED": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-2ADBB2F93AB1": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-BD8FCF067F20": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-6D83DFBB0DCD": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-4D5EFD5293AC": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-E8FEDF6CC88C": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-E8ABE7D2D95F": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-C5F692BB6167": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-F787607DEA83": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-4E7BA9FD02AD": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-3CF0CE56F1CD": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-BFF21A7FCEE0": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-BA31EE9F3059": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-5B94CACB9EBD": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-85499F02D88E": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-33D53A8B8236": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-A4E428BDD76C": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-03213DA8B6E6": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-5C5D5C34C213": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-49D69978711F": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-BEF10C17E26B": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-F480C469835B": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-EA36573C5D63": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-9029DA07D656": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-6A5352FBA8AD": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-6EFD55738481": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-257F12E0C38E": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-3051AD54CF69": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-4EBB64FBCDA4": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-94EFA3E65798": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-F8E741C4C239": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-16364784FF2B": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-FFFB00C24F78": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-48CAEC0FC190": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-166916ED1740": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-893B7220CC5B": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-ACDF1CACFA8C": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-01BD5EC670F4": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-0E3916853004": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-1B26EC05F250": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-C47342A6D284": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-068C49DCD497": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-CD322FD1EEDD": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-1D4F41358420": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-648723EE660F": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-2FB87F333A42": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-C2BBB8C32E3E": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-6DB52D3EDE6F": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-195A4F63AA9D": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-B94E9C12672D": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-ECCFC5AB5B24": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-EE358656E846": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-E258395FAFAD": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-B3AF066BCD84": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-818AD1B07838": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-A20E82D50B88": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-F27F9B4500EE": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-59B3EE279B3D": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-E8151C54D317": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-12FBEDB7A6DF": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-77637624FFB8": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-1FBCFC7E2A7A": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-FBB4F40F3833": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-488772370F2C": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-E152D224C858": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-79A31F635F2C": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-EE6FE72B8A0B": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-3C14F6811942": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-EF23E1E9C69B": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-58FB85ECF9D0": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-015EF52A2867": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-83AACF3DF732": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-7051E0D2E535": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-5F009D3F7071": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-736D98C4384E": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-432C7267A5EB": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-788019E26D31": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-9F3CCF36BA58": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-50A4B2201747": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-A80E802A2C58": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-22A5339C770B": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-D1583FA6C7B8": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-ED027DA15782": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-5F46299C24CC": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-90A521C28F2D": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-DB309D29715F": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-4F28EDF15308": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-AF5FD776FA08": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-C4CA9655D760": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-D137A728D3BE": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-2804557F17EA": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-68176E9BD133": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-E2CC0B2FBF7B": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-698E684E8E5B": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-DD21B999B0CE": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-5C7B76183248": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-9605F451DD32": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-353FD2E8C05B": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-57EA0B042B99": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-166F05C850AD": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-B59538ED6FD5": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-440055F80080": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-04773767CD90": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-56F08C33C4EB": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-9053585EC413": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-CA61F8757410": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-3BE51B5C75B5": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-AB654312C423": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-BCEF94E2F263": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-394A66BFE868": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-982F687D262E": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-1F7E38F7CEE8": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-28BAEB9356F8": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-7929E968EEBA": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-8EAAB6A752F8": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-F364DEC0FCA5": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-6E24521B58D6": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-52A37CA8DFDA": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-306F4C53257F": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-A77FD9D0E96E": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-5A67E56404BA": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-9822C13661B6": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-7538E421463F": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-055B8D926B32": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-662A16068BA0": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-8F3E49A8DF63": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-EF452BAD7E3D": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-4D060D01BEC6": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-DE0DD5E39683": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-305EABD1B069": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-DA34C87C567F": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-DDA1D5CE9757": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-2D0299E82353": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-D9C9242336AA": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-72C9D7A9F00A": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-077ED979A816": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-881002A9175A": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-ACD3C9D87469": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-B3214DC7A7AA": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-335BF841AA14": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-0A65093527AB": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-D932D845D389": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-A399252B3570": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-DD9A732CEC46": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-A6728FD814CE": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-D3834818563F": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-71CEDF6943AB": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-D63548063A97": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-241E762386EF": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-D10ED2BD1AF6": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-87E099DC7CBB": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
+    },
+    "P-51EBC5784ABB": {
+      "cited_by_count": null,
+      "status": "unmatched",
+      "source": "OpenAlex",
+      "note": "Added 2026-12-09 after the citation snapshot; not queried yet"
     }
   }
 }

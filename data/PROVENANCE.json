@@ -1,11 +1,11 @@
 {
-  "snapshot_date": "2026-11-14",
+  "snapshot_date": "2026-12-09",
   "packaged_at": "2026-10-22",
   "source_site_commit": "f845ddcbac9e6713007d163dd59c5903bacdf6f3",
   "website": "https://lcl5743.github.io/time-space-literature-library/",
-  "records": 9030,
-  "abstracts": 8323,
-  "blog_articles": 242,
+  "records": 9235,
+  "abstracts": 8489,
+  "blog_articles": 248,
   "citation_source": "OpenAlex",
   "citation_matched": 4843,
   "excluded": [
@@ -16,8 +16,8 @@
     "credentials",
     "hosting identity/configuration"
   ],
-  "coverage": "2010–2026 title screen of 15 conferences plus AISTATS, UAI and TMLR, ICLR 2027 submissions listed before rebuttal, and key papers from reading lists; not exhaustive or fully publication-verified",
-  "dataset_version": "2026.11.14.2",
+  "coverage": "2010–2026 title screen of 15 conferences plus AISTATS, UAI and TMLR, CIKM 2026 and SDM 2026 from the publishers’ proceedings, ICLR 2027 submissions listed before rebuttal, and key papers from reading lists; not exhaustive or fully publication-verified",
+  "dataset_version": "2026.12.09.1",
   "corrections": [
     {
       "date": "2026-10-22",
@@ -207,6 +207,52 @@
       ],
       "summary": "Complete official paper lists screened with the original conference title pattern; venue and year from the official list; abstracts from official pages or an identical-title arXiv version. Coverage rows added per venue-year and the three venues added to coverage_venues.",
       "citations": "new records are unmatched (null) until queried; existing counts unchanged"
+    },
+    {
+      "date": "2026-12-09",
+      "added_records": 205,
+      "added_by_source": {
+        "CIKM 2026 and SDM 2026 proceedings (Crossref)": 106,
+        "TMLR official directory, papers accepted after the journal cutoff": 11,
+        "six blogger posts of 2026-11-15 to 2026-12-06": 48,
+        "ECCV 2026 volumes indexed by DBLP after October": 40
+      },
+      "blog_articles": 248,
+      "verification": {
+        "script": "scripts/verify-records.py",
+        "upgraded_to_formal": 6354,
+        "already_formal_confirmed": 667,
+        "year_corrected": 27,
+        "doi_corrected": 2,
+        "doi_added": 146,
+        "venue_corrected": 3,
+        "left_for_review": {
+          "title_mismatch": 1,
+          "venue_mismatch": 3,
+          "year_mismatch": 0,
+          "doi_unresolved": 22,
+          "year_conflict_unchanged": 1
+        },
+        "sources": [
+          "papers.nips.cc",
+          "proceedings.iclr.cc",
+          "proceedings.mlr.press (ICML)",
+          "openaccess.thecvf.com (CVPR, ICCV)",
+          "ecva.net (ECCV)",
+          "Crossref REST API"
+        ]
+      },
+      "status_after": {
+        "正式来源已核验": 7329,
+        "待核验": 1010,
+        "书目部分核验；展示已核验": 535,
+        "含冲突；见待核验页": 157,
+        "正式论文集已核验": 116,
+        "书目部分核验": 88
+      },
+      "coverage_rows": "ICCV even years and ECCV odd years marked as not held; CIKM 2026, SDM 2026, AISTATS, UAI, TMLR and ECCV 2026 rows re-dated",
+      "summary": "Papers from proceedings published since November and from six new blogger posts added; every record with a DOI or in an official proceedings listing checked for title, venue and year. Each correction keeps the old value in conflicts.",
+      "citations": "new records are unmatched (null) until queried; existing counts unchanged"
     }
   ],
   "journal_collection": {
@@ -245,14 +291,14 @@
     }
   },
   "deadlines": {
-    "retrieved_at": "2026-11-14T00:03:31Z",
+    "retrieved_at": "2026-12-09T00:54:24Z",
     "source": "https://github.com/ccfddl/ccf-deadlines",
-    "source_commit": "dae323c710347eb3d7dd40c5a29acb07229bb4a5",
+    "source_commit": "d60b0beec70d747f2fed2b3de9b465512cb23a14",
     "license": "MIT",
     "venues": 27,
-    "editions": 172,
+    "editions": 173,
     "scope": "data/deadline-scope.json",
-    "verification": "Community-maintained dates copied without per-edition checks against the calls for papers; CVPR 2027 and SIGIR 2027 were compared with their official pages on 2026-11-14",
+    "verification": "Community-maintained dates copied without per-edition checks against the calls for papers; empty cells are labelled (not announced, biennial, not yet founded, not in source) and projected months are estimates from earlier editions",
     "refresh": "npm run deadlines:collect"
   }
 }
