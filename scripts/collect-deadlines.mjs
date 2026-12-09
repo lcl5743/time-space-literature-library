@@ -65,7 +65,7 @@ export function normalizeVenue(scope,entry){
    return round});
   return {year:conf.year,official_url:String(conf.link||''),timezone,conference_dates:String(conf.date||''),place:String(conf.place||''),rounds};
  }).filter(e=>Number.isInteger(e.year)).sort((a,b)=>a.year-b.year);
- return {id:scope.id,name:scope.name,full_name:String(entry.description||''),area:scope.area,coverage:!!scope.coverage,rank:entry.rank||{},source_file:scope.file,editions};
+ return {id:scope.id,name:scope.name,full_name:String(entry.description||''),area:scope.area,coverage:!!scope.coverage,...(scope.cycle?{cycle:scope.cycle}:{}),...(scope.first_edition?{first_edition:scope.first_edition}:{}),rank:entry.rank||{},source_file:scope.file,editions};
 }
 
 async function get(url,type='text'){const r=await fetch(url,{headers:{'User-Agent':'time-space-literature-library deadlines collector (https://github.com/lcl5743/time-space-literature-library)'}});if(!r.ok)throw new Error(`HTTP ${r.status} for ${url}`);return r[type]()}

@@ -1,12 +1,14 @@
 """Title screen of AISTATS, UAI and TMLR against their complete official paper lists.
 Applies the title pattern of the original 15-venue screen, adds missing matches with official metadata,
 and records one coverage row per venue-year. Raw responses stay in ignored cache/venues.
+TMLR combines the library's journal inventory with the current official directory, so papers accepted after the
+inventory cutoff are screened too.
 Usage: python3 scripts/screen-venues.py [--write]   (dry run without --write)
 """
 import argparse, collections, datetime, difflib, hashlib, html, json, re, subprocess, time
 import xml.etree.ElementTree as ET
 from pathlib import Path
-from urllib.parse import quote
+from urllib.parse import quote, urlencode
 ROOT=Path(__file__).resolve().parents[1]
 CACHE=ROOT/'cache/venues';CACHE.mkdir(parents=True,exist_ok=True)
 TODAY=datetime.date.today().isoformat()
@@ -28,7 +30,7 @@ def fetch(url,pause=1.0):
             text=body.decode('utf-8','replace');path.write_text(text,encoding='utf-8');time.sleep(pause);return text
         if code==b'404':return ''
         if attempt==3:raise RuntimeError(f'HTTP {code.decode(errors="replace")} for {url}')
-        time.sleep(5*2**attempt)
+        time.sleep((30 if code in(b'429',b'503') else 5)*2**attempt)  # rate limits need a longer pause
 clean=lambda s:re.sub(r'\s+',' ',html.unescape(re.sub(r'<[^>]+>',' ',s or ''))).strip()
 def norm(t):
     t=re.sub(r'^\[(?:Oral|Poster|Spotlight|Short(?: Paper)?)\]\s*','',t or '',flags=re.I)
@@ -87,10 +89,32 @@ def uai_list(year,url):
         for pdf,title,authors in re.findall(r'<tr><td><a href="([^"]+\.pdf)">(.*?)</a></td><td>(.*?)</td></tr>',page,re.S):
             rows.append({'title':clean(title),'authors':'; '.join(a.strip() for a in clean(authors).split(',') if a.strip()),'pdf':pdf,'abstract':''})
     return rows
+def tmlr_directory():
+    """Current TMLR accepted-paper directory; same parser as scripts/collect-ml-journals.py. Fetched fresh on every run."""
+    url='https://jmlr.org/tmlr/papers/';path=CACHE/(hashlib.sha1(url.encode()).hexdigest()[:20]+'.txt')
+    if path.exists() and path.stat().st_mtime<time.time()-86400:path.unlink()
+    page=fetch(url);rows=[]
+    for block in re.findall(r'<li\b[^>]*class="item\b[^>]*>(.*?)</li>',page,re.S|re.I):
+        title=re.search(r'<h4[^>]*>.*?<b>(.*?)</b>',block,re.S|re.I);authors=re.search(r'<i>(.*?)</i>',block,re.S|re.I);year=re.search(r'</i>\s*,?\s*\w+\s+(20\d{2})',block,re.I)
+        forum=re.search(r'href="(https://openreview.net/forum\?id=[^"]+)"',block);pdf=re.search(r'href="(https://openreview.net/pdf\?id=[^"]+)"',block)
+        if all([title,authors,year,forum]):rows.append({'title':clean(title.group(1)),'authors':'; '.join(a.strip() for a in clean(authors.group(1)).split(',') if a.strip()),'url':forum.group(1),'pdf':pdf.group(1) if pdf else '','year':int(year.group(1)),'journal_id':''})
+    if len(rows)<1000:raise SystemExit(f'TMLR directory parser returned only {len(rows)} papers; nothing written')
+    return rows
 NS={'a':'http://www.w3.org/2005/Atom'}
+def openalex_abstracts(dois):
+    """Abstracts that OpenAlex holds for these DOIs (rebuilt from its word-position index), in batches of 50 per request."""
+    out={}
+    for i in range(0,len(dois),50):
+        q=urlencode({'filter':'doi:'+'|'.join(dois[i:i+50]),'per-page':50,'select':'id,doi,abstract_inverted_index'})
+        for w in json.loads(fetch('https://api.openalex.org/works?'+q,pause=1.0) or '{"results":[]}')['results']:
+            idx=w.get('abstract_inverted_index')
+            if not idx:continue
+            words=sorted((pos,word) for word,positions in idx.items() for pos in positions)
+            out[w['doi'].removeprefix('https://doi.org/').lower()]=(clean(' '.join(word for _,word in words)),w['id'])
+    return out
 def arxiv_by_title(title):
     q=re.sub(r'\s+',' ',re.sub(r'[^A-Za-z0-9\- ]',' ',title)).strip()
-    text=fetch('https://export.arxiv.org/api/query?max_results=5&search_query='+quote('ti:"'+q+'"'),pause=3.2)
+    text=fetch('https://export.arxiv.org/api/query?max_results=5&search_query='+quote('ti:"'+q+'"'),pause=7.0)  # arXiv answers 429 after about 40 quicker queries
     try:entries=ET.fromstring(text).findall('a:entry',NS)
     except ET.ParseError:return None
     for e in entries:
@@ -106,9 +130,10 @@ def main():
         for year,url in sorted(years.items()):lists.append((venue,year,url,pmlr_list(url),'pmlr'))
     for year,url in UAI_PAGES.items():lists.append(('UAI',year,url,uai_list(year,url),'uai-site'))
     tmlr=json.loads((ROOT/'data/journals/tmlr.json').read_text(encoding='utf-8'))
-    for year in sorted({p['year'] for p in tmlr['papers']}):
-        rows=[{'title':p['title'],'authors':'; '.join(a['name'] for a in p.get('authors',[])),'url':p['official_url'],'pdf':p.get('pdf_url',''),'journal_id':p['id']} for p in tmlr['papers'] if p['year']==year]
-        lists.append(('TMLR',year,'https://jmlr.org/tmlr/papers/',rows,'tmlr'))
+    inventory=[{'title':p['title'],'authors':'; '.join(a['name'] for a in p.get('authors',[])),'url':p['official_url'],'pdf':p.get('pdf_url',''),'year':p['year'],'journal_id':p['id']} for p in tmlr['papers']]
+    known={r['url'] for r in inventory};tmlr_rows=inventory+[r for r in tmlr_directory() if r['url'] not in known]
+    for year in sorted({r['year'] for r in tmlr_rows}):
+        lists.append(('TMLR',year,'https://jmlr.org/tmlr/papers/',[r for r in tmlr_rows if r['year']==year],'tmlr'))
     new,present,near,coverage=[],[],[],[]
     for venue,year,url,rows,kind in lists:
         if not rows:raise SystemExit(f'{venue} {year}: empty paper list from {url}; nothing written')
@@ -142,7 +167,8 @@ def main():
            'doi':'','arxiv':arxiv,'official_url':page,'main_url':page,'pdf_url':r.get('pdf',''),'code_url':'','project_url':'','source_urls':[url],
            'evidence':{'title':f'{page}；{TODAY} 官方论文目录','authors':f'{page}；{TODAY} 官方论文目录','venue':listing,'year':listing},'stage':f'{TODAY} 官方论文目录补查','conflicts':[],'verified_date':TODAY,'paper_notes':None,'abstract_gist':gist(abstract),'keywords':'','scope_status':''}
         if kind=='tmlr':
-            ev=f"{url}；本库期刊集合 {r['journal_id']}（TMLR 官方录用目录）";p['evidence'].update(title=ev,authors=ev,venue=ev,year=ev)
+            ev=f"{url}；本库期刊集合 {r['journal_id']}（TMLR 官方录用目录）" if r['journal_id'] else f"{url}；{TODAY} TMLR 官方录用目录"
+            p['evidence'].update(title=ev,authors=ev,venue=ev,year=ev)
         if r.get('pdf'):p['evidence']['pdf_url']=f'{page}；{TODAY} 官方论文页面'
         if arxiv:p['evidence']['arxiv']=f'https://arxiv.org/abs/{arxiv}；{TODAY} arXiv API，题名一致'
         if abstract:

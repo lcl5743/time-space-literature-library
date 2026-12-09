@@ -20,8 +20,8 @@
     {"id": "vldb", "name": "VLDB", "area": "data", "coverage": true, "file": "conference/DB/vldb.yml"},
     {"id": "sdm", "name": "SDM", "area": "data", "coverage": true, "file": "conference/DB/sdm.yml"},
     {"id": "cvpr", "name": "CVPR", "area": "vision", "coverage": true, "file": "conference/AI/cvpr.yml"},
-    {"id": "iccv", "name": "ICCV", "area": "vision", "coverage": true, "file": "conference/AI/iccv.yml"},
-    {"id": "eccv", "name": "ECCV", "area": "vision", "coverage": true, "file": "conference/AI/eccv.yml"},
+    {"id": "iccv", "name": "ICCV", "area": "vision", "coverage": true, "file": "conference/AI/iccv.yml", "cycle": "odd"},
+    {"id": "eccv", "name": "ECCV", "area": "vision", "coverage": true, "file": "conference/AI/eccv.yml", "cycle": "even"},
     {"id": "ecmlpkdd", "name": "ECML PKDD", "area": "data", "coverage": false, "file": "conference/DB/pkdd.yml"},
     {"id": "icdm", "name": "ICDM", "area": "data", "coverage": false, "file": "conference/DB/icdm.yml"},
     {"id": "wsdm", "name": "WSDM", "area": "data", "coverage": false, "file": "conference/DB/wsdm.yml"},
@@ -33,6 +33,6 @@
     {"id": "emnlp", "name": "EMNLP", "area": "nlp", "coverage": false, "file": "conference/AI/emnlp.yml"},
     {"id": "uai", "name": "UAI", "area": "ml", "coverage": true, "file": "conference/AI/uai.yml"},
     {"id": "aistats", "name": "AISTATS", "area": "ml", "coverage": true, "file": "conference/AI/aistats.yml"},
-    {"id": "colm", "name": "COLM", "area": "ml", "coverage": false, "file": "conference/AI/colm.yml"}
+    {"id": "colm", "name": "COLM", "area": "ml", "coverage": false, "file": "conference/AI/colm.yml", "first_edition": 2024}
   ]
 }

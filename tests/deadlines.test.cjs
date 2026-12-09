@@ -42,11 +42,21 @@ const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8'));
  assert.equal(U.upcoming(data,at('2025-01-01T00:00:00Z'),{area:'vision'}).length,0);assert.equal(U.upcoming(data,at('2025-01-01T00:00:00Z'),{query:'time & space'}).length,2);
  assert.deepEqual(U.remaining(at('2025-09-25T11:59:59Z'),at('2025-09-22T10:59:59Z')),{past:false,days:3,hours:1});assert.equal(U.remaining(1,2).past,true);
  const c=U.cell(venue,2026);assert.deepEqual(c.dated.map(d=>d.date),['2025-09-24']);assert.equal(c.pending,1);assert.equal(U.cell(venue,2030),null);
+ // Reasons for missing editions and projected months.
+ const ed=(year,paper)=>({year,rounds:[{label:'',paper:{local:paper+' 23:59:59',utc:paper+'T11:59:59Z'}}]});
+ const biennial={name:'B',cycle:'odd',editions:[ed(2023,'2023-03-08'),ed(2025,'2025-03-07')]},young={name:'Y',first_edition:2024,editions:[ed(2024,'2024-03-29'),ed(2025,'2025-03-28'),ed(2026,'2026-03-31')]};
+ assert.equal(U.gap(biennial,2024,2026),'off-year');assert.equal(U.gap(biennial,2025,2026),null);assert.equal(U.gap(biennial,2027,2026),'not-announced');
+ assert.equal(U.gap(young,2023,2026),'not-founded');assert.equal(U.gap(young,2027,2026),'not-announced');assert.equal(U.gap({name:'O',editions:[ed(2021,'2020-10-01'),ed(2023,'2022-10-01')]},2022,2026),'not-in-source');
+ assert.deepEqual(U.estimate(young,2027),{from:'2027-03',to:'2027-03',editions:[2024,2025,2026]});
+ assert.deepEqual(U.estimate({name:'I',editions:[ed(2025,'2024-10-01'),ed(2026,'2025-09-24')]},2028),{from:'2027-09',to:'2027-10',editions:[2025,2026]},'Deadlines in the year before the conference project to the year before');
+ assert.deepEqual(U.estimate({name:'J',editions:[ed(2024,'2024-02-01'),ed(2025,'2025-07-31')]},2026),{from:'2026-07',to:'2026-07',editions:[2024,2025]},'A spread wider than three months falls back to the latest edition');
+ assert.equal(U.estimate({name:'M',editions:[{year:2026,rounds:[1,2,3].map(()=>ed(2026,'2026-01-01').rounds[0])}]},2027),null,'No projection for venues with more than two rounds');
+ assert.deepEqual(U.tableYears({venues:[{editions:[{year:2020},{year:2021}]},{editions:[{year:2021}]},{editions:[{year:2021},{year:2022}]}]}),[2021,2022],'Years that few venues have in the source are left out of the table');
  const ics=U.ics(U.upcoming(data,at('2025-09-01T00:00:00Z')),at('2025-09-01T00:00:00Z'));
  assert.match(ics,/BEGIN:VEVENT\r\nUID:demo-2026-0-abstract@/);assert.match(ics,/DTSTART:20250925T115959Z/);assert.match(ics,/SUMMARY:DEMO 2026 paper deadline \(first round\)/);assert.ok(!/TBD/.test(ics),'Undated rounds are not exported');
  // Stored snapshot: every scoped venue present, instants consistent with the published local time.
  const stored=read('data/deadlines.json'),scope=read('data/deadline-scope.json');
- assert.deepEqual(stored.venues.map(v=>v.id),scope.venues.map(v=>v.id));assert.equal(new Set(stored.venues.map(v=>v.id)).size,stored.venues.length);assert.match(stored.source.commit,/^[0-9a-f]{40}$/);assert.ok(!Number.isNaN(Date.parse(stored.retrieved_at)));
+ assert.deepEqual(stored.venues.map(v=>v.id),scope.venues.map(v=>v.id));for(const s of scope.venues){const v=stored.venues.find(x=>x.id===s.id);assert.equal(v.cycle,s.cycle,`${s.name} cycle`);assert.equal(v.first_edition,s.first_edition,`${s.name} first edition`);if(s.cycle)assert.ok(v.editions.every(e=>e.year%2===(s.cycle==='odd'?1:0)),`${s.name} has an edition outside its cycle`)}assert.equal(new Set(stored.venues.map(v=>v.id)).size,stored.venues.length);assert.match(stored.source.commit,/^[0-9a-f]{40}$/);assert.ok(!Number.isNaN(Date.parse(stored.retrieved_at)));
  const library=read('data/library.json'),journals=new Set(read('data/journal-scope.json').journals.map(j=>j.id.toUpperCase()));for(const name of library.coverage_venues.filter(n=>!journals.has(n)))assert.ok(stored.venues.some(v=>v.name===name&&v.coverage),`Coverage venue ${name} has no deadline record`);
  let dated=0;
  for(const v of stored.venues){assert.ok(v.editions.length,`${v.name} has no editions`);

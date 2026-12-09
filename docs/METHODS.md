@@ -16,7 +16,25 @@ Reading lists and survey reference lists are compared with the collection by nor
 
 ### Venue screens
 
-`scripts/screen-venues.py` screens AISTATS, UAI and TMLR against their complete official paper lists with the title pattern of the original conference screen: PMLR volume pages for AISTATS and for UAI from 2019, the official UAI pages for 2011 and 2013–2018, and the TMLR accepted-paper directory held in the journal collection. A title match is added when no record has the same normalized title; a close title (similarity ≥ 0.9) of the same venue and year ±1 is reported as a near-duplicate instead. Abstracts come from the official paper page, or from the arXiv version only when the arXiv title is identical. Each venue-year gets a coverage row with the list size and match counts. Without `--write` the script is a dry run.
+`scripts/screen-venues.py` screens AISTATS, UAI and TMLR against their complete official paper lists with the title pattern of the original conference screen: PMLR volume pages for AISTATS and for UAI from 2019, the official UAI pages for 2011 and 2013–2018, and the TMLR accepted-paper directory held in the journal collection. A title match is added when no record has the same normalized title; a close title (similarity ≥ 0.9) of the same venue and year ±1 is reported as a near-duplicate instead. Abstracts come from the official paper page, or from the arXiv version only when the arXiv title is identical. Each venue-year gets a coverage row with the list size and match counts. Without `--write` the script is a dry run. The TMLR list combines the journal collection with the current official directory, so papers accepted after the journal cutoff are screened as well.
+
+`scripts/screen-crossref.py` screens proceedings that the publisher has registered with Crossref but DBLP has not indexed yet (CIKM 2026 and SDM 2026 in December 2026). It walks the complete Crossref listing bounded by DOI prefix, record type and publication dates, keeps the works whose container title is exactly the proceedings title, and applies the same title pattern and duplicate rules. The script stops without writing when the listing is shorter than a plausible proceedings size or the walk ends early.
+
+### Record verification
+
+`scripts/verify-records.py` checks records against official sources in three passes and upgrades a record to “正式来源已核验 / 正式会议与年份已核验” only when title, venue and year agree:
+
+1. Official proceedings listings, matched by exact normalized title: NeurIPS (papers.nips.cc), ICLR (proceedings.iclr.cc), ICML (PMLR), CVPR and ICCV (CVF Open Access) and ECCV (ECVA).
+2. Crossref metadata for records with a DOI. The title must agree (normalized, or a similarity of at least 0.95 for long titles), and the container title or event name must name the venue. The conference year is read from the event name (ACM), the volume (AAAI), the DOI (IJCAI, ACL Anthology) or the container title (ECCV, ICDE, SDM, ICDM); otherwise the publication year must be within one year.
+3. A Crossref title search, restricted to the venue's DOI prefix, for records without a DOI. Only an identical normalized title is accepted, and the DOI is then added.
+
+Crossref often splits ACM titles into a title and a subtitle; either part, or both together, may match. Corrections are made only where the source is unambiguous, and each one is noted in the record's `conflicts` with the old value:
+
+- Year: when the official listing or the publisher gives a conference year one year away from the record (for example ECCV 2024 papers that DBLP dates by their 2025 publication).
+- DOI: when the stored DOI does not resolve or belongs to another paper, and a Crossref title search in the venue's DOI prefix returns the identical title.
+- Venue: when the record's own DOI belongs to the proceedings of exactly one other tracked venue, for records from third-party lists only.
+
+Records that are already marked as formally verified are not changed; disagreements with them, and every title, venue or year disagreement that the script cannot settle, are listed in `cache/venues/verify-report.json`. Submissions under review are never upgraded, and records marked “含冲突” stay for manual review.
 
 ## Conference deadlines
 

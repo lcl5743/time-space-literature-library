@@ -6,6 +6,19 @@ The deadlines page (`deadlines.html`) shows abstract, paper, rebuttal and decisi
 
 Dates are copied from [ccfddl/ccf-deadlines](https://github.com/ccfddl/ccf-deadlines), a community-maintained list under the MIT licence. They are not checked edition by edition against the calls for papers, so the official link stored with every edition is the authority. Editions that the source has not listed yet are absent, and dates the source marks `TBD` are shown as “to be announced”.
 
+## Empty cells in the venue × year table
+
+The table starts at the first year for which at least half of the venues have an edition in the source (2021 in the December 2026 snapshot; the source lists almost no 2020 editions). A cell without a date names the reason:
+
+| Label | Meaning |
+| --- | --- |
+| To be announced, with “Projected …” | The conference has not published dates for this edition yet. The month is projected from the paper deadlines of up to three previous editions: when they fall within three months of one another the range is shown, otherwise the latest edition's month. Venues with more than two rounds get no projection. The projection is not an official date. |
+| Biennial | ICCV is held in odd years and ECCV in even years (`cycle` in `data/deadline-scope.json`). |
+| Not yet founded | The year is before the first edition (`first_edition`; COLM started in 2024). |
+| Not in source | A past edition that the source does not list. Check the conference website. |
+
+Rebuttal and decision dates are shown only for the rounds where the source records them (22 of 315 rounds in the December 2026 snapshot); the page says so when these dates are switched on.
+
 Journals are listed with their official links only. No per-journal submission policy or special-issue deadline is recorded.
 
 ## Files
