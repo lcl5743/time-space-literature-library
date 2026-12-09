@@ -1,13 +1,13 @@
 {
  "schema": 1,
- "retrieved_at": "2026-11-14T00:03:31Z",
+ "retrieved_at": "2026-12-09T00:54:24Z",
  "source": {
   "name": "ccfddl/ccf-deadlines",
   "url": "https://github.com/ccfddl/ccf-deadlines",
   "license": "MIT",
   "kind": "community-maintained",
-  "commit": "dae323c710347eb3d7dd40c5a29acb07229bb4a5",
-  "commit_url": "https://github.com/ccfddl/ccf-deadlines/tree/dae323c710347eb3d7dd40c5a29acb07229bb4a5"
+  "commit": "d60b0beec70d747f2fed2b3de9b465512cb23a14",
+  "commit_url": "https://github.com/ccfddl/ccf-deadlines/tree/d60b0beec70d747f2fed2b3de9b465512cb23a14"
  },
  "note": "Deadlines are copied from a community-maintained list and are not verified against each call for papers. The official link of every edition is the authority.",
  "venues": [
@@ -134,12 +134,16 @@
       {
        "label": "",
        "abstract": {
-        "local": "2026-05-05 11:59:00",
-        "utc": "2026-05-05T11:59:00Z"
+        "local": "2026-05-05 11:59:59",
+        "utc": "2026-05-05T11:59:59Z"
        },
        "paper": {
         "local": "2026-05-07 11:59:59",
         "utc": "2026-05-07T11:59:59Z"
+       },
+       "rebuttal": {
+        "local": "2026-08-04 11:59:59",
+        "utc": "2026-08-04T11:59:59Z"
        },
        "decision": {
         "local": "2026-09-25 11:59:59",
@@ -284,10 +288,17 @@
      "rounds": [
       {
        "label": "",
+       "abstract": {
+        "local": "2027-01-14 23:59:59",
+        "utc": "2027-01-15T11:59:59Z"
+       },
        "paper": {
-        "local": null,
-        "utc": null,
-        "note": "TBD"
+        "local": "2027-01-22 23:59:59",
+        "utc": "2027-01-23T11:59:59Z"
+       },
+       "decision": {
+        "local": "2027-05-03 23:59:59",
+        "utc": "2027-05-04T11:59:59Z"
        }
       }
      ]
@@ -1150,6 +1161,10 @@
         "local": "2026-10-25 23:59:59",
         "utc": "2026-10-26T11:59:59Z"
        },
+       "rebuttal": {
+        "local": "2026-12-20 23:59:59",
+        "utc": "2026-12-21T11:59:59Z"
+       },
        "decision": {
         "local": "2027-01-04 23:59:59",
         "utc": "2027-01-05T11:59:59Z"
@@ -1757,7 +1772,7 @@
      "year": 2027,
      "official_url": "https://2027.sigmod.org/",
      "timezone": "AoE",
-     "conference_dates": "June 13-19, 2027",
+     "conference_dates": "June 13-18, 2027",
      "place": "Huntington Beach, CA, USA",
      "rounds": [
       {
@@ -2818,7 +2833,7 @@
      "year": 2027,
      "official_url": "https://cvpr.thecvf.com/Conferences/2027",
      "timezone": "UTC-12",
-     "conference_dates": "June 22-25, 2027",
+     "conference_dates": "June 22-24, 2027",
      "place": "Seattle, WA, United States",
      "rounds": [
       {
@@ -2850,6 +2865,7 @@
    "full_name": "IEEE International Conference on Computer Vision",
    "area": "vision",
    "coverage": true,
+   "cycle": "odd",
    "rank": {
     "ccf": "A",
     "core": "A*",
@@ -2938,6 +2954,7 @@
    "full_name": "European Conference on Computer Vision",
    "area": "vision",
    "coverage": true,
+   "cycle": "even",
    "rank": {
     "ccf": "B",
     "core": "A*",
@@ -3254,7 +3271,7 @@
      "year": 2027,
      "official_url": "https://ecmlpkdd.org/2027/",
      "timezone": "AoE",
-     "conference_dates": "September 20-24, 2027",
+     "conference_dates": "August 30 - September 3, 2027",
      "place": "Eindhoven, The Netherlands",
      "rounds": [
       {
@@ -3525,7 +3542,7 @@
      "year": 2027,
      "official_url": "https://wsdm-conference.org/2027/",
      "timezone": "UTC-12",
-     "conference_dates": "February 15 - 19, 2027",
+     "conference_dates": "February 16 - 18, 2027",
      "place": "Cordis, Hong Kong SAR, China",
      "rounds": [
       {
@@ -3695,7 +3712,7 @@
      "year": 2027,
      "official_url": "https://sigir2027.org/",
      "timezone": "AoE",
-     "conference_dates": "July 18-24, 2027",
+     "conference_dates": "July 20-22, 2027",
      "place": "San Jose, California, USA",
      "rounds": [
       {
@@ -3707,6 +3724,10 @@
        "paper": {
         "local": "2027-01-21 23:59:59",
         "utc": "2027-01-22T11:59:59Z"
+       },
+       "decision": {
+        "local": "2027-04-05 23:59:59",
+        "utc": "2027-04-06T11:59:59Z"
        }
       }
      ]
@@ -4132,6 +4153,28 @@
        }
       }
      ]
+    },
+    {
+     "year": 2027,
+     "official_url": "https://2027.acmmm.org/",
+     "timezone": "AoE",
+     "conference_dates": "November 8-12, 2027",
+     "place": "Hong Kong SAR, China",
+     "rounds": [
+      {
+       "label": "",
+       "abstract": {
+        "local": null,
+        "utc": null,
+        "note": "TBD"
+       },
+       "paper": {
+        "local": null,
+        "utc": null,
+        "note": "TBD"
+       }
+      }
+     ]
     }
    ]
   },
@@ -4355,6 +4398,10 @@
        "paper": {
         "local": "2027-01-04 23:59:59",
         "utc": "2027-01-05T11:59:59Z"
+       },
+       "decision": {
+        "local": "2027-05-07 23:59:59",
+        "utc": "2027-05-08T11:59:59Z"
        }
       }
      ]
@@ -4813,6 +4860,7 @@
    "full_name": "Conference on Language Modeling",
    "area": "ml",
    "coverage": false,
+   "first_edition": 2024,
    "rank": {
     "ccf": "N",
     "core": "N",
